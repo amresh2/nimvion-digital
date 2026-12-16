@@ -14,7 +14,7 @@ export async function POST(request: NextRequest) {
     if (!data.country || !data.service || data.message.length < 10 || data.message.length > 5000) return NextResponse.json({ error: "Please complete the required fields and add a project message of at least 10 characters." }, { status: 400 });
     const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
     const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
-    if (!supabaseUrl || !serviceKey) return NextResponse.json({ error: "Enquiry storage is not configured yet. Please try again later or email hello@nimvion.com." }, { status: 503 });
+    if (!supabaseUrl || !serviceKey) return NextResponse.json({ error: "Enquiry storage is not configured yet. Please try again later or email amreshamreshyadav028@gmail.com." }, { status: 503 });
     const save = await fetch(`${supabaseUrl}/rest/v1/enquiries`, { method: "POST", headers: { "Content-Type": "application/json", apikey: serviceKey, Authorization: `Bearer ${serviceKey}`, Prefer: "return=minimal" }, body: JSON.stringify({ name:data.name, email:data.email, company:data.company || null, country:data.country, service:data.service, budget:data.budget || null, message:data.message }) });
     if (!save.ok) { const detail = await save.text(); console.error("Supabase enquiry insert failed:", detail); return NextResponse.json({ error: "We couldn't save your enquiry right now. Please try again later." }, { status: 502 }); }
     const resendKey = process.env.RESEND_API_KEY;

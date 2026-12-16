@@ -3,7 +3,7 @@ export const site = {
   shortName: "NIMVION",
   tagline: "Build. Create. Grow.",
   description: "NIMVION DIGITAL helps ambitious businesses build a stronger digital presence through creative design, modern websites and strategic digital marketing.",
-  email: "hello@nimvion.com",
+  email: "amreshamreshyadav028@gmail.com",
   nav: [
     { label: "Home", href: "/" }, { label: "About", href: "/about" },
     { label: "Services", href: "/services" }, { label: "Work", href: "/portfolio" },

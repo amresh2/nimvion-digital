@@ -66,7 +66,7 @@ If Resend is not configured, enquiries are still saved in Supabase; email notifi
 
 ## 4. Configure site URL and brand contact details
 
-Set `NEXT_PUBLIC_SITE_URL` to the eventual website URL, e.g. `https://nimvion.com`. Update `hello@nimvion.com` in `lib/site.ts`, `components/Footer.tsx`, contact/legal pages and the API error message after you create your real business email. Update social links in `components/Footer.tsx`.
+Set `NEXT_PUBLIC_SITE_URL` to the eventual website URL, e.g. `https://nimvion.com`. Update `amreshamreshyadav028@gmail.com` in `lib/site.ts`, `components/Footer.tsx`, contact/legal pages and the API error message after you create your real business email. Update social links in `components/Footer.tsx`.
 
 ## 5. Build for production
 
